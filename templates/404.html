@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#000000" />
+    <title>Page Not Found - ZEECLOTHS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/static/css/styles.css" />
+    <link rel="stylesheet" href="/static/css/login.css" />
+  </head>
+  <body>
+    <img alt="ZEECLOTHS" src="/static/images/background.jpg" />
+    <div class="scrim" aria-hidden="true"></div>
+
+    <main class="login-container">
+      <div class="login-card">
+        <div class="login-header">
+          <h1 class="login-title">404</h1>
+          <p class="login-subtitle">Page not found. The page you're looking for doesn't exist.</p>
+        </div>
+
+        <div class="login-footer">
+          <a href="{{ url_for('index') }}" class="register-link">Go back to home page</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
